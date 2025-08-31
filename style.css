@@ -1,0 +1,178 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 30px;
+    font-family: sans-serif;
+    background-color: navy;
+
+}
+
+nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+h1 {
+    padding: 10px;
+    font-size: 50px;
+    text-align: left;
+    font-family: sans-serif;
+
+}
+
+.intro {
+    text-align: justify;
+    font-size: 30px;
+    padding: 10px;
+    line-height: 50px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: navy;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+img[src *="jpg"] {
+    width: 500px;
+    height: 300px;
+    padding-top: 20px;
+    border-radius: 50px;
+
+}
+
+.city p {
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+
+}
+
+.city {
+    justify-items: center;
+}
+
+.tips {
+    color: white;
+    font-size: 15px;
+    margin-top: 0px;
+    line-height: 50px;
+}
+
+table {
+    width: 100%;
+
+    /* justify-self: center; */
+    margin-top: 50px;
+    height: 200px;
+    text-align: center;
+    border-color: white;
+    /* table-layout: fixed;  */
+
+}
+
+table th {
+    padding: 10px;
+    background-color: navy;
+    color: white;
+    font-size: x-large;
+    width: 50%;
+    
+}
+
+table td {
+    background-color: rgba(95, 95, 200, 0.685);
+    font-size: x-large;
+    width: 50%;
+}
+table caption{
+    color: navy;
+    font-weight: bold;
+    font-size: 35px;
+}
+blockquote {
+    line-height: 60px;
+    
+    font-family: papyrus;
+    font-size: 30px;
+    background-color: rgba(0, 0, 128, 0.181);
+    display: inline;
+}
+
+blockquote::highlight {
+    color: rgba(0, 0, 128, 0.214);
+}
+
+.quote {
+    margin: 50px 20px 20px 20px;
+
+}
+
+.newsletter {
+    border-radius: 10px;
+    width: 100%;
+    align-content: center;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+form {
+    background-color: navy;
+    padding: 15px;
+    display: block;
+    padding-top: 40px;
+
+}
+
+.newsletter h2 {
+    color: navy;
+    margin-bottom: 10px;
+}
+
+.newsletter button {
+
+    padding: 12px 20px;
+
+    background: white;
+    border: none;
+    color: navy;
+    font-size: 16px;
+    border-radius: 5px;
+
+}
+
+.newsletter button:hover {
+    background: rgb(149, 149, 244);
+}
+
+.newsletter input[type="email"] {
+    width: 35%;
+    display: block;
+    justify-self: center;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+footer{
+    height: 200px;
+    width: 100%;
+    background-color: navy;
+    align-content: center;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    
+}
